@@ -1,0 +1,70 @@
+{
+  "2026": {
+    "4": {
+      "pazaryeri": {
+        "Trendyol": {
+          "ciro": 899.6999999999999,
+          "alis": 31.815899999999992,
+          "kargo": 0.0,
+          "komisyon": 25.02,
+          "diger": 122.97,
+          "sabit": 0.0
+        },
+        "Hepsiburada": {
+          "ciro": 359.0,
+          "alis": 10.605299999999998,
+          "kargo": 0.0,
+          "komisyon": 50.4,
+          "diger": 0.0,
+          "sabit": 0.0
+        },
+        "Amazon": {
+          "ciro": 0.0,
+          "alis": 0.0,
+          "kargo": 0.0,
+          "komisyon": 0.0,
+          "diger": 0.0,
+          "sabit": 0.0
+        },
+        "n11": {
+          "ciro": 0.0,
+          "alis": 0.0,
+          "kargo": 0.0,
+          "komisyon": 0.0,
+          "diger": 0.0,
+          "sabit": 0.0
+        },
+        "Pazarama": {
+          "ciro": 0.0,
+          "alis": 0.0,
+          "kargo": 0.0,
+          "komisyon": 0.0,
+          "diger": 0.0,
+          "sabit": 0.0
+        },
+        "İdefix": {
+          "ciro": 0.0,
+          "alis": 0.0,
+          "kargo": 0.0,
+          "komisyon": 0.0,
+          "diger": 0.0,
+          "sabit": 0.0
+        },
+        "Shopify": {
+          "ciro": 0.0,
+          "alis": 0.0,
+          "kargo": 0.0,
+          "komisyon": 0.0,
+          "diger": 0.0,
+          "sabit": 0.0
+        }
+      },
+      "ekstra_gider": {
+        "Paketleme Gideri": 0.0,
+        "Reklam Gideri": 0.0,
+        "Bağkur": 0.0,
+        "Gelir Vergisi": 0.0
+      }
+    }
+  }
+}

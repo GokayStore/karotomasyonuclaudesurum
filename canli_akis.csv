@@ -1,0 +1,4 @@
+﻿siparis_no,tarih,pazaryeri,sku,urun_adi,adet,satis_fiyati,alis_maliyeti,kargo_gider,komisyon_gider,diger_gider,sabit_gider,net_kar,kar_marji
+T-001,2026-04-05,Trendyol,B1728,Kolay İplik Takma Aparatı / TK-001,2,349.9,21.210599999999996,0.0,16.68,81.98,0.0,579.9294,82.87073449557016
+T-002,2026-04-05,Trendyol,B1728,Kolay İplik Takma Aparatı / TK-001,1,199.9,10.605299999999998,0.0,8.34,40.99,0.0,139.9647,70.01735867933967
+H-001,2026-04-05,Hepsiburada,B1728,Kolay İplik Takma Aparatı / TK-001,1,359.0,10.605299999999998,0.0,50.4,0.0,0.0,297.9947,83.00688022284123
